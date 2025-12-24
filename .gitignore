@@ -1,0 +1,20 @@
+## ide
+**/.idea
+*.iml
+rebel.xml
+
+## backend
+**/target
+**/logs
+
+## front
+**/*.lock
+os_del.cmd
+os_del_doc.cmd
+.svn
+.history
+
+# Ignore local license key file for jeecg
+**/jeecglic.properties
+*.tar
+*.code-workspace
