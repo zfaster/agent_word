@@ -87,6 +87,7 @@ smart-word-agent-v2/
 - 对于超长文档，程序会自动分块处理以避免超出 LLM 上下文限制。
 
 ## 联系我
+![ad2.png](images/ad2.png)
 ![ad.png](images/ad.png)
 ---
 
